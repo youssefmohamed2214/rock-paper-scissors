@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissors Emoji</title>
+    <link rel="stylesheet" href="game.css">
+</head>
+    <body>
+        <p>rock paper scissors</p>
+        <div class="choice-buttons-container">
+            <input type="button" class="btn_choice" value="✊">
+            <input type="button" class="btn_choice" value="🖐️">
+            <input type="button" class="btn_choice" value="✌️">
+        </div>
+
+        <div>
+            <p class="RoundResult">lets fun i will beats you</p>
+            <p class="RoundChoices">pick your choice</p>
+            <p class="scoresResult">score: you 0   pc 0</p>
+        </div>
+        <div>
+            <input type="button" class="autoplay-button" value="autoplay" onclick="autoplay();">
+            <input type="button" class="reset-button" value="reset score" onclick="reset_score();">
+        </div>
+    </body>
+    <script src="game.js"></script>
+</html>
